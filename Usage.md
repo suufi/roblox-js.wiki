@@ -1,5 +1,5 @@
 <div align="center">
-  <h3 align="right"> roblox-js Wiki – Usage </h1>
+  <h2 align="right">Usage – roblox-js Wiki</h1>
 </div>
 
 #### Functions
