@@ -2,8 +2,6 @@
   <h3 align="right"> roblox-js Wiki – Usage </h1>
 </div>
 
-## Usage
-
 #### Functions
 
 All functions have alternate forms, arguments are either passed:
