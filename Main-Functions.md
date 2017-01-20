@@ -60,6 +60,7 @@ Exiles user with userId `target` from `group` and using option `deleteAllPosts`.
 
 (Promise)
 
+[Back to the Top](#top)
 ***
 
 ### forumPost
@@ -80,6 +81,7 @@ Creates a new forum thread with subject `subject` and body `body` in the subforu
 (Promise)
 - postId (number)
 
+[Back to the Top](#top)
 ***
 
 ### getPlayers
@@ -122,6 +124,7 @@ Ordering rules of the output is as follows:
     - Current percentage of players indexed (out of the total number of members in the group)
       - This may be somewhat inaccurate due to ROBLOX's semi-broken member counter but it is guaranteed to be 100 when the function is complete.
 
+[Back to the Top](#top)
 ***
 
 ### groupPayout
@@ -147,6 +150,7 @@ Performs a payout in group with the groupId `group`. If `recurring` is true this
 
 (Promise)
 
+[Back to the Top](#top)
 ***
 
 ### handleJoinRequest
@@ -163,6 +167,7 @@ Performs a payout in group with the groupId `group`. If `recurring` is true this
 
 (Promise)
 
+[Back to the Top](#top)
 ***
 
 ### message
@@ -179,6 +184,7 @@ Sends a message with `body` and `subject` to the user with id `recipient`.
 
 (Promise)
 
+[Back to the Top](#top)
 ***
 
 ### post
@@ -194,6 +200,7 @@ Posts message `message` on the group wall with groupId `group`.
 
 (Promise)
 
+[Back to the Top](#top)
 ***
 
 ### setRank
@@ -213,6 +220,7 @@ Promotes player with userId `target` in group with groupId `group` to rank `rank
 (Promise)
 - newRoleSetId (number)
 
+[Back to the Top](#top)
 ***
 
 ### shout
@@ -229,6 +237,7 @@ Shouts message `message` in the group with groupId `group`. Leaving `message` em
 
 (Promise)
 
+[Back to the Top](#top)
 ***
 
 ### upload
@@ -256,4 +265,5 @@ Uploads `data` to `asset` with `itemOptions`. If asset is empty a new asset will
   - AssetId (number)
   - AssetVersionId (number)
 
+[Back to the Top](#top)
 ***
