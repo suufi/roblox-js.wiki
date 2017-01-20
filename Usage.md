@@ -27,13 +27,13 @@ _or_
 var rbx = require('roblox-js');
 
 var options = {
-  username: 'shedletsky',
-  password: 'hunter2'
+  group: 831895,
+  message: 'Check it out! I'm using roblox-js.'
 }
 
-rbx.login(options)
+rbx.shout(options)
 .then(function (info) {
-  console.log('Logged in with ID ' + info.userId)
+  console.log('`Shouted "${options.message}" in group ${options.group}`)
 })
 .catch(function (err) {
   console.error(err.stack);
